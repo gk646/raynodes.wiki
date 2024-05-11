@@ -12,6 +12,7 @@ raynodes has all the conventional shortcuts that you can expect from an applicat
 **CTRL+LeftClick** (click on a node)**: Add to Selection  
 **CTRL+RightClick** (drag)**: Delete nodes in selection  
 **DEL**: Delete selected nodes  
+**LEFT ALT**: Show pin data types
 
 ### Shortcuts
  
