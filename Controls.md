@@ -22,3 +22,8 @@ raynodes has all the conventional shortcuts that you can expect from an applicat
 **CTRL+Z**: Undo Action  
 **CTRL+Y**: Redo Action  
 
+**CTRL+S**: Save file - will open dialogue if its not named yet
+**CTRL+O**: Open File - opens the file chooser dialogue  
+**CTRL+SHIFT+S**: Save As - allows to save the current project with a new name and location
+
+
