@@ -2,7 +2,9 @@
 
 ## How to!
 
-
+Click on the button on the left of the screen to open the NodeCreator. Inside click the +Add button to create a new node with the given name. After its created you will see a list menu to the left displaying all your created nodes. You can click on any one to inspect and edit it close. 
+To delete the whole node click the Bin button on the list-tab. To edit the node name click the Edit button on the list-tab. 
+On the right you will see your created node. Use the button to the left and right to add or remove components respectively.
 
 ## How they are saved!
 
